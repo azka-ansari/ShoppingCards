@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+
+    <header>
+
+       <!-- <img src="logo.png" alt="#"> -->
+        <h1>sHOPPING </h1>
+
+        <div class="icon">
+            <i class="fa-solid fa-bag-shopping" id="openCart"></i>
+            <span class="cart-count">0</span>
+
+        </div>
+
+    </header>
+
+    <div class="shop">
+        <h2 class="card-title">Your Card</h2>
+        <div class="card-content">
+            <p class="empty-cart">Your cart is empty.</p>
+        </div>
+        <div class="total">
+            <h1 class="total-title">Total :</h1>
+            <h1 class="total-price">$0</h1>
+        </div>
+        <button class="btn-buy">Buy Now </button>
+        <i class="fa-solid fa-xmark" id="card-close"></i>
+
+    </div>
+
+    <section class="products">
+
+        <div class="card" data-id="1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA_zZjxcv0ptehREpT2K0ypePr4Yzj89PLwRG0jNwdgfIzKBDFJoGzxu9Q&s=10" alt="">
+            <p class="category">Footwear</p>
+            <h2> Sneakers</h2>
+            <p class="price">$35.99 <span>$70.99</span></p>
+            <button class="add-card">Add To Cart</button>
+        </div>
+
+        <div class="card" data-id="2">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2023/12/367634376/OE/WJ/TW/14386780/navy-500x500.jpg"
+                alt="">
+            <p class="category">Clothing</p>
+            <h2>Hoodie</h2>
+            <p class="price">$24.99 <span>$34.99</span></p>
+            <button class="add-card">Add To Cart</button>
+        </div>
+
+        <div class="card" data-id="3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS38m2bA8QC4jkMIvtjOAkrTOR6t-33guHbqhIBY5965mtzulNi0GYrMSRL&s=10" alt="">
+            <p class="category">Electronics</p>
+            <h2>Headphones</h2>
+            <p class="price">$59.99 <span>$79.99</span></p>
+            <button class="add-card">Add To Cart</button>
+        </div>
+
+        <div class="card" data-id="4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShfK1nyUhPrK345bN-GVBVLjxOLzbT7xsckRoCsi7C-lXTQQ8-WLsweZU&s=10"
+                alt="">
+            <p class="category">Electronics</p>
+            <h2>Smart Watch</h2>
+            <p class="price">$99.99 <span>$129.99</span></p>
+            <button class="add-card">Add To Cart</button>
+        </div>
+
+        <div class="card" data-id="5">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqAxgEYA2Tj_SEgIOYz0MhPA-4G6OtKhQcn8dQ8okJmA&s=10"
+                alt="">
+            <p class="category">Accessories</p>
+            <h2>leady's Perfume</h2>
+            <p class="price">$44.99 <span>$64.99</span></p>
+            <button class="add-card">Add To Cart</button>
+        </div>
+
+        <div class="card" data-id="6">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1qCisc9dFLdvJC67V0_60LoBNFoe9kekGwayr-OuhGQ&s=10" alt="#">
+            <p class="category">Kitchen</p>
+            <h2>Coffee Mug</h2>
+            <p class="price">$54.99 <span>$74.99</span></p>
+            <button class="add-card">Add To Cart</button>
+        </div>
+
+        <div class="card" data-id="7">
+            <img src="https://thumbs.dreamstime.com/b/minimalist-study-light-shadow-table-lamps-striking-silhouette-against-dark-background-captivating-black-white-377240211.jpg"
+                alt="">
+            <p class="category">Decor</p>
+            <h2>Table Lamp</h2>
+            <p class="price">$99.99 <span>$149.99</span></p>
+            <button class="add-card">Add To Cart</button>
+        </div>
+
+        <div class="card" data-id="8">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWY-wWVn3p6tr23CUQuA9KwZPChVfpaI8AqG9g28NybQ&s=10"
+                alt="">
+            <p class="category">Home Decor</p>
+            <h2>Wall Clock</h2>
+            <p class="price">$36.99 <span>$59.99</span></p>
+            <button class="add-card">Add To Cart</button>
+        </div>
+
+        <div class="card" data-id="9">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8WEvUPMD6jWLs-9rWA0iQwWtplyYlOcpke-xGyJSrzg&s=10"
+                alt="">
+            <p class="category">Sports</p>
+            <h2>Water Bottle</h2>
+            <p class="price">$39.99 <span>$59.99</span></p>
+            <button class="add-card">Add To Cart</button>
+        </div>
+
+        <div class="card" data-id="10">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR75CGhriTenbD0qXLBk70pecOXRV5YlaD-WP6xTcyAfw&s=10" alt="">
+            <p class="category"> Clothing</p>
+            <h2>Sports Shirt</h2>
+            <p class="price">$29.99 <span>$59.99</span></p>
+            <button class="add-card">Add To Cart</button>
+        </div>
+
+        <div class="card" data-id="11">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3fIkEEgrCvANpyJAhin4m-d8Iozkvb84Z8KQuS8KPPg&s=10" alt="">
+            <p class="category">Clothing</p>
+            <h2>Cap</h2>
+            <p class="price">$10.99 <span>$59.99</span></p>
+            <button class="add-card">Add To Cart</button>
+        </div>
+
+        <div class="card" data-id="12">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc6IbvFTlTshmp9Yyt2WEFQiDf1t6jtJRKLytgBn32fA&s=10"
+                alt="">
+            <p class="category">Electronics</p>
+            <h2>Laptop</h2>
+            <p class="price">$59.99 <span>$59.99</span></p>
+            <button class="add-card">Add To Cart</button>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

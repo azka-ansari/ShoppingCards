@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+background: linear-gradient(135deg, #031f2d, #000000);
+}
+
+header {
+background: linear-gradient(135deg, #000000, #031f2d );
+    color: rgb(255, 255, 255);
+    padding: 25px;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+header h1{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 50px;
+}
+
+
+
+.icon i {
+    margin-top: 10px;
+    font-size: 37px;
+    color:white;
+}
+
+.icon {
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: red;
+    color: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+}
+
+.icon i:hover {
+    color: gray;
+}
+
+.remove-item{
+    font-size:20px;
+    color:red;
+    cursor:pointer;
+    margin-left:15px;
+}
+
+.remove-item:hover{
+    color:black;
+}
+
+
+.card {
+    width: 350px;
+    background:rgb(7, 25, 41);
+    /* display: inline-block; */
+    margin: 12px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    /* transition: 2s; */
+     border: 1px solid white;
+    border-radius: 20px;
+    box-shadow: 0px 0px 50px aqua;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-left: 40px;
+    margin-top: 180px !important;
+
+}
+.card:hover {
+    cursor: pointer;
+  transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.4);
+}
+
+.card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+.category {
+    color: rgb(221, 217, 217);
+    margin: 15px;
+    font-size: 18px;
+}
+
+.card h2 {
+    color: aqua;
+    margin: 15px;
+    font-size: 28px;
+}
+
+.price {
+    color: yellow;
+    /* color: green; */
+    font-size: 24px;
+    font-weight: bold;
+    margin: 15px;
+}
+
+.price span {
+    color: gray;
+    text-decoration: line-through;
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+.add-card {
+    width: 90%;
+    margin: 15px;
+    padding: 12px;
+    background: rgb(1, 47, 253);
+    color: yellow;
+    
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: aqua;
+}
+
+
+.shop {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 360px;
+    height: 100%;
+background: linear-gradient(135deg, #022c42, #000000);
+    box-shadow: -2px 0 10px black;
+    padding: 65px 20px 40px;
+    z-index: 100;
+    overflow: auto;
+    transition: 0.5s;
+}
+
+.shop.active {
+    right: 0;
+}
+
+.card-title {
+    color: aliceblue;
+    text-align: center;
+    font-size: 30px;
+}
+
+.card-box {
+    display: flex;
+        justify-content:space-between;
+
+    align-items: center;
+    margin-top: 20px;
+}
+
+.card-box img {
+    width: 100px;
+    height: 100px;
+    border-radius: 6px;
+    margin-right: 20px;
+}
+
+.card-detail {
+    display: grid;
+     flex:1;
+    gap: 8px;
+    margin-left: auto;
+}
+
+.card-product {
+    font-size: 16px;
+    line-height: 1;
+}
+
+.card-price {
+    font-weight: 500;
+}
+
+.card-quantity {
+    display: flex;
+    width: 100px;
+    border: 1px solid #999;
+    border-radius: 6px;
+}
+
+.card-quantity button {
+    background-color: transparent;
+    width: 30px;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.card-quantity .decrement {
+    background-color: #eee7e7;
+    border-radius: 2px;
+}
+
+.card-quantity .number {       
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    border-left: 1px solid #eee7e7;
+    border-right: 1px solid #eee7e7;
+    cursor: default;
+}
+
+.total {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    border: 1px solid yellow;
+    height: 1px;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.total-title{
+    color: yellow ;
+}
+
+.total-price {
+    color: aqua;
+    margin-left: 10px;
+    font-weight: 600;
+}
+
+.total h1 {
+    margin-top: 29px;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.btn-buy {
+    display: block;
+    padding: 10px 30px;
+    background-color: black;
+    border-radius: 6px;
+    font-size: 16px;
+    color: white;
+    margin: 29px auto 0;
+    cursor: pointer;
+}
+
+
+#card-close {
+    color: white;
+    position: absolute;
+    top: 20px;
+    right: 15px;
+    font-size: 35px;
+    cursor: pointer;
+}
